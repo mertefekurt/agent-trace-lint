@@ -2,11 +2,11 @@
 
 ![Agent Trace Lint cover](assets/readme-cover.svg)
 
-## Working map
+Offline linting for AI agent tool-call traces.
 
-![Workflow diagram](assets/readme-diagram.svg)
+`Python`
 
-## Run it
+## Start here
 
 ```bash
 git clone https://github.com/mertefekurt/agent-trace-lint.git
@@ -15,13 +15,8 @@ python -m pip install -e ".[dev]"
 agent-trace-lint examples/broken-trace.json
 ```
 
-## What to notice
+## Repository
 
-Offline linting for AI agent tool-call traces. It is a compact working note as much as a project: commands, file map, and the reasoning are kept close together.
+[Open the source on GitHub →](https://github.com/mertefekurt/agent-trace-lint)
 
-| Detail | Value |
-| --- | --- |
-| Area | model evaluation |
-| Entry | `agent-trace-lint` |
-| Input | JSON document |
-| Output | readable terminal output |
+[MIT License](LICENSE)
